@@ -1,0 +1,13 @@
+{
+	"name": "ApolloCloud",
+	"short_name": "ApolloCloud",
+	"start_url": "/",
+	"theme_color": "#141414",
+	"background_color": "#141414",
+	"description": "Apollo Cloud",
+	"display_override": ["minimal-ui"],
+	"display": "standalone",
+	"icons": [
+		{ "src": "/themes/apollo/core/img/apollocloud-pwa-512.png?v=4", "type": "image/png", "sizes": "512x512", "purpose": "any" }
+	]
+}

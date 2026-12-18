@@ -1,0 +1,7 @@
+# segredos e artefatos de runtime — NUNCA versionar
+.env
+*.env
+!env.*.exemplo
+!env.exemplo
+CREDENCIAIS*
+*.log
