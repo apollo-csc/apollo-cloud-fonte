@@ -1,0 +1,10 @@
+# segredos e artefatos de runtime — NUNCA versionar
+.env
+*.env
+!env.*.exemplo
+!env.exemplo
+CREDENCIAIS*
+*.log
+
+# Satoshi: licença FFL, não pode ir para o Git. O instalador copia de SATOSHI_DIR.
+deploy/theme-apollo/core/fonts/

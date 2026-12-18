@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<info xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:noNamespaceSchemaLocation="https://apps.nextcloud.com/schema/apps/info.xsd">
+    <id>apollo_theme</id>
+    <name>Apollo Theme</name>
+    <summary>Identidade visual Apollo Cloud (interno)</summary>
+    <description>Injeta o CSS da marca Apollo (iconografia, cores, login) como asset estático do app e faz a conta nova nascer no tema claro. Marca nova desde 1.1.0 (brandbook de 01/11/2026). Sem interface de configuração — o CSS é parte do produto, não editável pela administração. Gerado por deploy/build-custom-icons-css.py. Desde 1.1.5 mostra o link do código-fonte (AGPL-3.0) na entrada, em Informações pessoais e em Ajuda, com o endereço em occ config:app:set apollo_theme source_url.</description>
+    <version>1.1.5</version>
+    <licence>agpl</licence>
+    <author>Apollo Solution</author>
+    <namespace>ApolloTheme</namespace>
+    <category>customization</category>
+    <bugs>https://apollosolution.com.br</bugs>
+    <dependencies>
+        <!-- max-version com folga: o app só injeta CSS (baixo risco de quebra por API).
+             Apollo controla os upgrades; revalidar e ampliar quando o NC se aproximar da 45. -->
+        <nextcloud min-version="30" max-version="45"/>
+    </dependencies>
+</info>
